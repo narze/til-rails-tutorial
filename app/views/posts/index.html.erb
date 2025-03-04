@@ -1,0 +1,10 @@
+<div>
+  <h1 class="font-bold text-4xl">Posts</h1>
+  <%#= @posts %>
+
+  <% @posts.each do |post| %>
+    <div>
+      <%= post.title %> (<%= post.id %>)
+    </div>
+  <% end %>
+</div>

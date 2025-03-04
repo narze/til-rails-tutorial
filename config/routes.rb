@@ -1,4 +1,8 @@
 Rails.application.routes.draw do
+  # These are the same route with different syntax
+  # get "posts", controller: "posts", action: "index"
+  # get "posts", to: "posts#index"
+  get "posts" => "posts#index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
