@@ -1,10 +1,12 @@
 <div>
   <h1 class="font-bold text-4xl">Posts</h1>
-  <%#= @posts %>
+  <%#= debug @posts %>
 
   <% @posts.each do |post| %>
     <div>
-      <%= post.title %> (<%= post.id %>)
+      <a href="/posts/<%= post.id %>" class="hover:underline">
+        <%= post.title %> (<%= post.id %>)
+      </a>
     </div>
   <% end %>
 </div>
