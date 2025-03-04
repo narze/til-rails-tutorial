@@ -1,23 +1,9 @@
-<div>
-  <h1 class="font-bold text-4xl">New Post</h1>
+<% content_for :title, "New post" %>
 
-  <%= form_with model: @post, class: "flex flex-col gap-4" do |f| %>
-    <div>
-      <%= f.label :title %>
-      <%= f.text_field :title, class: "input" %>
-    </div>
+<div class="md:w-2/3 w-full">
+  <h1 class="font-bold text-4xl">New post</h1>
 
-    <div>
-      <%= f.label :body %>
-      <%= f.text_area :body, class: "input" %>
-    </div>
+  <%= render "form", post: @post %>
 
-    <div>
-      <%= f.submit class: "btn btn-primary" %>
-    </div>
-  <% end %>
-
-  <div>
-    <%= link_to "Back", posts_path, class: "hover:underline" %>
-  </div>
+  <%= link_to "Back to posts", posts_path, class: "w-full sm:w-auto text-center mt-2 sm:mt-0 sm:ml-2 rounded-md px-3.5 py-2.5 bg-gray-100 hover:bg-gray-50 inline-block font-medium" %>
 </div>

@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :posts
   # These are the same route with different syntax
   # get "posts", controller: "posts", action: "index"
   # get "posts", to: "posts#index"
