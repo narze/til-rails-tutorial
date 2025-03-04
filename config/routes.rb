@@ -3,7 +3,10 @@ Rails.application.routes.draw do
   # get "posts", controller: "posts", action: "index"
   # get "posts", to: "posts#index"
   get "posts" => "posts#index"
+  get "/posts/new" => "posts#new"
+  post "posts" => "posts#create"
   get "/posts/:id" => "posts#show"
+
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 

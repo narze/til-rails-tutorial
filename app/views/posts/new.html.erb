@@ -1,0 +1,23 @@
+<div>
+  <h1 class="font-bold text-4xl">New Post</h1>
+
+  <%= form_with model: @post, class: "flex flex-col gap-4" do |f| %>
+    <div>
+      <%= f.label :title %>
+      <%= f.text_field :title, class: "input" %>
+    </div>
+
+    <div>
+      <%= f.label :body %>
+      <%= f.text_area :body, class: "input" %>
+    </div>
+
+    <div>
+      <%= f.submit class: "btn btn-primary" %>
+    </div>
+  <% end %>
+
+  <div>
+    <%= link_to "Back", posts_path, class: "hover:underline" %>
+  </div>
+</div>
