@@ -1,13 +1,6 @@
 Rails.application.routes.draw do
   resources :posts
-  # These are the same route with different syntax
-  # get "posts", controller: "posts", action: "index"
-  # get "posts", to: "posts#index"
-  get "posts" => "posts#index"
-  get "/posts/new" => "posts#new"
-  post "posts" => "posts#create"
-  get "/posts/:id" => "posts#show"
-
+  root "posts#index"
 
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
